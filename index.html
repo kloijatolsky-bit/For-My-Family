@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For The King and Queen.</title>
+  <link rel="stylesheet" href="family.css" />
+</head>
+<body class="theme-neutral">
+  <!-- Ambient floating particles -->
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <!-- Background Audio & Floating Toggle -->
+  <audio id="bg-music" src="song/Rubia.mp3" loop preload="auto"></audio>
+  <button class="music-btn" id="music-toggle" type="button" aria-label="Toggle music">
+    🔇 Play Music
+  </button>
+
+  <!-- SCREEN 1: LANDING -->
+  <main class="view active" id="landing-view">
+    <div class="card landing-card">
+      <p class="eyebrow">A Little Corner Just For You Two</p>
+      <h1>Two Letters, Two Secrets</h1>
+      <p class="subtitle">Choose your envelope and enter your unique password to unlock.</p>
+
+      <div class="button-group">
+        <button class="env-btn btn-girly" data-target="friend1">
+          <span class="btn-icon">✦</span>
+          <span class="btn-label">Letter One</span>
+          <span class="btn-hint">Beauty &amp; Silence</span>
+        </button>
+
+        <button class="env-btn btn-fire" data-target="friend2">
+          <span class="btn-icon">🔥</span>
+          <span class="btn-label">Letter Two</span>
+          <span class="btn-hint">Intelligence &amp; Leadership</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- SCREEN 2: PASSWORD MODAL -->
+  <section class="view" id="password-view" aria-live="polite">
+    <div class="card password-card" id="password-card">
+      <button class="back-link" id="back-from-pw">← Back</button>
+      <div class="lock-badge" id="lock-badge">🔒</div>
+      <h2 id="pw-title">Enter Password</h2>
+      <p class="subtitle" id="pw-subtitle">This letter is locked just for you.</p>
+
+      <form id="pw-form" autocomplete="off">
+        <input
+          type="password"
+          id="pw-input"
+          placeholder="Type your secret password..."
+          required
+        />
+        <p class="error-msg" id="error-msg"></p>
+        <button type="submit" class="submit-btn" id="unlock-btn">Unlock Letter</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: LETTER 1 (PINK-BLUE GIRLY THEME) -->
+  <article class="view" id="letter-friend1">
+    <div class="card letter-card">
+      <button class="back-link" data-back>← Back to Envelopes</button>
+      <header class="letter-header">
+        <span class="letter-tag">To The One Who Makes a House feel like a Home ✦</span>
+        <h2>To </h2>
+      </header>
+
+      <div class="letter-body">
+        <p>
+          Happy Birthday MAA!!! As this year comes to an end, I hope you know the year to come is going to be so much better than this. Sakadaghan nga pwedi nimo ma pass nako, imong heart jud. Mabantayan tika in which you get emotional often. People call that a weakness. Being soft is not good in this age. But I disagree. A world led by the heart is a world worth waiting for. I inherited that side from you. Every time I see something worth crying for, I know you would understand how I feel. You gave me a piece of your heart, and I'm going to raise it to shine as bright as you always did in my eyes. I know I'm not always the best child, but I have the best mom so who cares? I'm going to keep trying to make your life better. The future holds something bright, Godbless and Happy birthday!!!
+        </p>
+      </div>
+
+      <footer class="letter-footer">
+        <p>Love remains everywhere, anytime ♡</p>
+      </footer>
+    </div>
+  </article>
+
+  <!-- SCREEN 4: LETTER 2 (YELLOW-ORANGE FIERY THEME) -->
+  <article class="view" id="letter-friend2">
+    <div class="card letter-card">
+      <button class="back-link" data-back>← Back to Envelopes</button>
+      <header class="letter-header">
+        <span class="letter-tag">For You 🔥</span>
+        <h2>To My Idol who puts the world's greatest to shame!</h2>
+      </header>
+
+      <div class="letter-body">
+        <p>
+          Happy Birthday Pa!!! Ahh karon ka, gi send jud ko nimo sa Computer path. Every achievement, victory and power gained was all because of you. For being there whenever I needed you. Daghan pud ang moments where I act irresponsible, pero never jud ko naka feel nga dili ko welcome. Imong pag discipline always feels like it comes from the part of the heart that only wants the best for us. There are also moments nga ako pud ang masuko, pero never jud na sya mo last. Because no matter how long I stay angry, how ugly my frown at you gets, I will never stay mad at you. Godbless, and to many more birthdays to come!
+        </p>
+      </div>
+
+      <footer class="letter-footer">
+        <p>You raised us well. 🔥</p>
+      </footer>
+    </div>
+  </article>
+
+  <script src="family.js"></script>
+</body>
+</html>
